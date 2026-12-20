@@ -1,49 +1,37 @@
-# `deus-minimum-representation-compressor` 🇬🇧
+# `deus-minimum-representation-compressor`
 
-**deus-minimum-representation-compressor — Task-Specific Semantic Context Compression (R* = argmin C(R))**
+**Task-Specific Structured Context Compressor (`R* = argmin C(R)` subject to `F(R) >= F_required`)**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-33CFFF.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B%20(Zero%20Deps)-0A57D6.svg)](https://www.python.org/)
-[![Deus Intus Sovereign OS](https://img.shields.io/badge/Deus%20Intus-Sovereign%20AI%20OS-4ade80.svg)](https://deusintus.co.uk)
+[![Sovereign AI](https://img.shields.io/badge/Deus%20Intus-Sovereign%20AI-4ade80.svg)](https://deusintus.co.uk/blog/sovereign-ai-uk-guide)
 
-Reference implementation of the Deus Intus Minimum Representation Compression Thesis (R* = argmin C(R) s.t. F(R) >= F_req): 94.22% structured token reduction at 100% accuracy.
-
-Built and verified by **[Deus Intus®](https://deusintus.co.uk)** (*The UK's First Turnkey Sovereign AI Business Operating System*).
-
----
+Zero-dependency Python reference implementation for selecting and projecting only the minimal subset of structured records and fields required to answer a specific query before sending context to an LLM.
 
 ## 5-Second Quickstart (Zero Dependencies)
-
-Requires only standard Python 3.9+ (`0` external `pip` packages):
 
 ```bash
 git clone https://github.com/deus-intus/deus-minimum-representation-compressor.git
 cd deus-minimum-representation-compressor
 python3 deus_minimum_representation_compressor.py --demo
+python3 -m unittest -v test_compressor.py
 ```
 
----
+## Scope & Honest Benchmarks
 
-## The Complete `deus-intus` Open-Source Sovereign Engineering Suite
-
-| Repository | What It Solves (In Plain English) |
-| :--- | :--- |
-| **[`deus-3way-reconciler`](https://github.com/deus-intus/deus-3way-reconciler)** | Stops AI agents from hallucinating financial transactions by enforcing deterministic Three-Way Matching (`[I] == [S] == [C]`). |
-| **[`deus-kalman-demand-filter`](https://github.com/deus-intus/deus-kalman-demand-filter)** | Discrete-event Kalman filter for smoothing noisy demand spikes, volatile spot prices, and routing to optimal suppliers. |
-| **[`deus-uk-business-mcp`](https://github.com/deus-intus/deus-uk-business-mcp)** | Stops AI models from guessing UK VAT math, profit margins, and 3-Way PO reconciliations (`[I]==[S]==[C]`). |
-| **[`deus-minimum-representation-compressor`](https://github.com/deus-intus/deus-minimum-representation-compressor)** | Reference implementation of the **Minimum Representation Thesis** (`94.22%` structured context token reduction, `75.51%` faster latency, `100.0%` accuracy). |
-| **[`deus-bounded-godel-gate`](https://github.com/deus-intus/deus-bounded-godel-gate)** | Solves the **Gödel Agent Self-Modification Paradox** via an external Tarski Meta-Hierarchy judge (`S_1 > S_0`). |
-| **[`deus-cyber-essentials-uk-auditor`](https://github.com/deus-intus/deus-cyber-essentials-uk-auditor)** | Read-only 2-second **UK Cyber Essentials Technical Host Checker** for local AI & MCP servers. |
-| **[`deus-pbft-consensus`](https://github.com/deus-intus/deus-pbft-consensus)** | Zero-dependency Practical Byzantine Fault Tolerance (PBFT) consensus state machine for local AI workforces. |
-| **[`deus-vectormesh`](https://github.com/deus-intus/deus-vectormesh)** | Zero-dependency local in-memory vector database based on Kademlia DHT routing. |
+- **Measured Structured Extraction Demo:** Filters 30 ERP JSON records (`3,601` tokens) down to the exact matching record & required fields (`50` tokens) in ~`1 ms` with deterministic SHA-256 receipting.
+- **Honest Boundary:** Applies strictly to task-specific structured record/field selection (JSON, SQL, ERP, API payloads) — does **not** claim universal compression for open-ended creative prose.
 
 ---
 
-## Enterprise Deployment: The Turnkey UK Sovereign AI Business OS
+## Support Sovereign AI (Buy Me a Drink)
 
-Want these verification engines wired natively into **Microsoft 365 (Outlook, Excel, Teams, SharePoint), Xero, Sage, QuickBooks, HubSpot, and Slack** on dedicated on-premise Apple Silicon—with **zero per-seat licence fees** and **100% Perpetual Client Code Ownership via statutory Deed of Assignment under UK IP Law**?
+All core developer utilities in this suite are free and MIT-licensed so anyone can run local-first, private AI without monthly SaaS rent.
 
-👉 **[Read the Published Thesis (`deusintus.co.uk/thesis`)](https://deusintus.co.uk/thesis#compression-thesis)** | **[Configure Specification & Claim 1 of 50 Allocations (`deusintus.co.uk/intake`)](https://deusintus.co.uk/intake)** | **[Inspect Sovereign Pricing & Tiers (`deusintus.co.uk/private-access`)](https://deusintus.co.uk/private-access)**
+- **Buy Me a Drink / Support Open-Source:** [Support via Deus Pay (`deusintus.co.uk/pay`)](https://deusintus.co.uk/pay?sku=buy-me-a-drink)
+- **Read the UK Sovereign AI Guide:** [deusintus.co.uk/blog/sovereign-ai-uk-guide](https://deusintus.co.uk/blog/sovereign-ai-uk-guide)
+- **Explore Sovereign Culture & Unite:** [deusintus.com](https://deusintus.com)
+- **Founding Early Adopters & Turnkey Business Packs:** [deusintus.co.uk/private-access](https://deusintus.co.uk/private-access)
 
 ---
 
